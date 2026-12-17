@@ -59,7 +59,3 @@
    - `/opt/3xuisslcert/xui-certctl`
    - `/usr/local/sbin/xui-certctl`
 3. Что `sudo /opt/3xuisslcert/xui-certctl postdeploy` реально перезапускает `x-ui`
-
-
-## AI Audit V1 (17.12.2026)
-Первичное подключение Central Issue #324: см. [AI_AUDIT_V1.md](AI_AUDIT_V1.md). Приёмка ожидается. Версия v1.0.5 не изменена.
